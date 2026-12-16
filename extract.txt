@@ -1,0 +1,4 @@
+1. Opened the assigned chart in a headless Chromium browser (ga6_watch.py).
+2. Collected the page text, HTML, network responses and a screenshot.
+3. A language model mapped each date code to revenue in whole dollars.
+4. Code checked the ID format, integer values and that no date code is missing.

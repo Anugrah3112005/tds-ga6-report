@@ -1,1 +1,3 @@
-# tds-ga6-report
+# GA6 chart report
+
+Revenue per date code, extracted from the assigned chart.
